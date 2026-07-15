@@ -1,29 +1,40 @@
 {
-  "name": "assistant",
-  "version": "1.0.0",
-  "description": "Backend for everday information that needs to live somewhere.",
-  "keywords": [
-    "backend",
-    "node",
-    "api",
-    "rest-api",
-    "assistant",
-    "js",
-    "javascript"
-  ],
-  "homepage": "https://github.com/bepm35/assistant#readme",
-  "bugs": {
-    "url": "https://github.com/bepm35/assistant/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/bepm35/assistant.git"
-  },
-  "license": "ISC",
-  "author": "d3n",
-  "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  }
+    "name": "assistant",
+    "version": "1.0.0",
+    "description": "Backend for everday information that needs to live somewhere.",
+    "keywords": [
+        "backend",
+        "node",
+        "api",
+        "rest-api",
+        "assistant",
+        "js",
+        "javascript"
+    ],
+    "homepage": "https://github.com/bepm35/assistant#readme",
+    "bugs": {
+        "url": "https://github.com/bepm35/assistant/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/bepm35/assistant.git"
+    },
+    "license": "ISC",
+    "author": "d3n",
+    "type": "module",
+    "scripts": {
+        "dev": "tsx watch src/index.ts",
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "test": "node --test"
+    },
+    "dependencies": {
+        "dotenv": "^17.4.2",
+        "fastify": "^5.10.0"
+    },
+    "devDependencies": {
+        "@types/node": "^26.1.1",
+        "tsx": "^4.23.1",
+        "typescript": "^5.9.2"
+    }
 }
